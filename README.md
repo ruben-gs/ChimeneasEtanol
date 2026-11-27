@@ -47,6 +47,28 @@ El plan completo está en **[manual.md](./manual.md)** (Edición México 2026).
 [Glosario](./manual.md#glosario) ·
 [Fuentes](./manual.md#anexo-fuentes-y-referencias)
 
+## Otros documentos del proyecto
+
+| Documento | Para qué sirve |
+|---|---|
+| [Guía del negocio por ensamble](./manual_negocio_chimeneas_bioetanol_es.md) | Versión sencilla del plan si la familia diseña y arma su propia chimenea. |
+| [Kit de trabajo del PMV](./kit_inicio_negocio_bioetanol_es.md) | Hojas para llenar: entrevistas, proveedores, prototipo, costos e incidentes. |
+| [Manual de marca (PDF)](./marca/manual_de_marca_aura_chimeneas.pdf) | Colores, tipografía, logotipo, tono, elementos web y lista de pendientes. |
+| [Sitio muestra](./sitio-muestra-metepec/) | Prototipo visual de la página web (concepto en desarrollo, no vende). |
+
+### Regenerar el manual de marca
+
+El PDF se crea con [`marca/generar_manual_marca.py`](./marca/generar_manual_marca.py)
+y las tipografías de `marca/fuentes/` (licencia OFL). Cuando se decida un pendiente,
+actualiza la lista `PENDIENTES` del script y vuelve a generarlo:
+
+```bash
+python3 -m venv /tmp/venv-marca && /tmp/venv-marca/bin/pip install "reportlab==4.2.5"
+/tmp/venv-marca/bin/python marca/generar_manual_marca.py
+```
+
+`reportlab` 4.2.5 funciona con el Python 3.9 de macOS; versiones más nuevas piden 3.10+.
+
 ## Estado y vigencia
 
 - Edición: México 2026 (Metepec, Estado de México).

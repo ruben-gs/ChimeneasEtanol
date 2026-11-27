@@ -2,145 +2,265 @@
 <html lang="es-MX">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f3ec">
-  <meta name="description" content="Aura Chimeneas: concepto de chimenea decorativa en desarrollo, inspirado en los materiales naturales y el diseño sereno de Metepec.">
-  <title>Aura Chimeneas — Fuego con intención</title>
-  <link rel="preconnect" href="https://images.unsplash.com">
-  <link rel="preconnect" href="https://cdn.shopify.com">
-  <link rel="preconnect" href="https://boschmarin.com">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f0e8">
+  <meta name="description" content="Aura Chimeneas: concepto de chimenea decorativa de mesa en desarrollo desde Metepec, Estado de México.">
+  <title>Aura Chimeneas</title>
+  <link rel="icon" href="assets/logo-320.png">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="script.js?v=4" defer></script>
 </head>
 <body>
-  <div class="concept-bar">Concepto en desarrollo <span aria-hidden="true">·</span> Aún no disponible para la venta</div>
-  <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="Aura Chimeneas, inicio">
-      <img class="brand-logo" src="assets/logo.png" alt="">
+  <!-- Definiciones compartidas de las ilustraciones (provisionales, no son fotos del producto) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="g-llama" x1="0" y1="1" x2="0" y2="0">
+        <stop offset="0" stop-color="#fbe3a7"/>
+        <stop offset=".35" stop-color="#e9873f"/>
+        <stop offset=".8" stop-color="#9a5137" stop-opacity=".85"/>
+        <stop offset="1" stop-color="#9a5137" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="g-nucleo" x1="0" y1="1" x2="0" y2="0">
+        <stop offset="0" stop-color="#fff6dc"/>
+        <stop offset=".6" stop-color="#f6c06c"/>
+        <stop offset="1" stop-color="#e9873f" stop-opacity="0"/>
+      </linearGradient>
+      <radialGradient id="g-resplandor">
+        <stop offset="0" stop-color="#e9873f" stop-opacity=".45"/>
+        <stop offset="1" stop-color="#e9873f" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="g-metal" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#2b2c26"/>
+        <stop offset=".5" stop-color="#4a4b43"/>
+        <stop offset="1" stop-color="#2b2c26"/>
+      </linearGradient>
+      <symbol id="chimenea" viewBox="0 0 400 260">
+        <ellipse cx="200" cy="252" rx="186" ry="7" fill="#23241e" opacity=".22"/>
+        <ellipse cx="200" cy="196" rx="120" ry="44" fill="url(#g-resplandor)"/>
+        <polygon points="62,196 338,196 372,214 28,214" fill="#3a3b33"/>
+        <polygon points="92,199 308,199 330,210 70,210" fill="#1f201b"/>
+        <rect x="28" y="214" width="344" height="30" fill="url(#g-metal)"/>
+        <line x1="28" y1="214.5" x2="372" y2="214.5" stroke="#ffffff" stroke-opacity=".2"/>
+        <rect x="48" y="244" width="26" height="7" fill="#23241e"/>
+        <rect x="326" y="244" width="26" height="7" fill="#23241e"/>
+        <g>
+          <ellipse cx="96" cy="205" rx="15" ry="6" fill="#d8d1c3"/>
+          <ellipse cx="123" cy="207" rx="12" ry="5" fill="#a59b8a"/>
+          <ellipse cx="147" cy="204" rx="13" ry="6" fill="#c4bba9"/>
+          <ellipse cx="170" cy="208" rx="10" ry="4" fill="#8d8574"/>
+          <ellipse cx="231" cy="208" rx="10" ry="4" fill="#c4bba9"/>
+          <ellipse cx="254" cy="205" rx="13" ry="6" fill="#8d8574"/>
+          <ellipse cx="279" cy="207" rx="14" ry="6" fill="#d8d1c3"/>
+          <ellipse cx="305" cy="204" rx="11" ry="5" fill="#a59b8a"/>
+        </g>
+        <path class="llama-viva lenta" d="M158 206 C141 199 143 176 156 162 C160 176 171 181 171 194 C171 202 165 206 158 206 Z" fill="url(#g-llama)"/>
+        <path class="llama-viva" d="M200 206 C150 201 150 152 178 121 C195 101 190 76 205 50 C215 81 246 101 241 151 C239 186 226 204 200 206 Z" fill="url(#g-llama)"/>
+        <path class="llama-viva" d="M200 206 C179 201 177 171 192 151 C200 141 200 126 206 113 C214 136 228 151 224 179 C222 196 212 205 200 206 Z" fill="url(#g-nucleo)"/>
+        <path class="llama-viva lenta" d="M240 206 C229 201 230 186 239 176 C242 186 250 189 250 198 C250 203 246 206 240 206 Z" fill="url(#g-llama)"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="barra-concepto envoltura">Concepto en desarrollo <span aria-hidden="true">·</span> Aún no disponible para la venta</div>
+
+  <header class="encabezado envoltura">
+    <a class="marca" href="#inicio" aria-label="Aura Chimeneas, inicio">
+      <img class="logo" src="assets/logo-320.png" alt="" width="42" height="42">
       <span>AURA <em>CHIMENEAS</em></span>
     </a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú"><span></span><span></span></button>
-    <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span></button>
+    <nav id="menu" class="menu" aria-label="Navegación principal">
       <a href="#concepto">El concepto</a>
+      <a href="#pieza">La pieza</a>
       <a href="#materiales">Materiales</a>
-      <a href="#proceso">Nuestro proceso</a>
-      <a class="nav-cta" href="#contacto">Seguir el proyecto <span aria-hidden="true">↗</span></a>
+      <a href="#proceso">Proceso</a>
+      <a class="boton-borde" href="#contacto">Seguir el proyecto <span aria-hidden="true">→</span></a>
     </nav>
   </header>
 
-  <main>
-    <section class="hero" id="inicio">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> Diseño nacido en Metepec</p>
-        <h1>El fuego.<br><span>En su forma</span><br>más serena.</h1>
-        <p class="hero-intro">Estamos explorando una chimenea decorativa que une materiales honestos, formas sencillas y el placer de reunirse alrededor de una llama.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#concepto">Conoce la idea <span aria-hidden="true">↓</span></a>
-          <span class="hero-note">Un proyecto local<br>en etapa de diseño</span>
+  <main id="inicio">
+    <section class="portada envoltura">
+      <div class="portada-texto">
+        <p class="etiqueta">Diseño nacido en Metepec</p>
+        <h1>El fuego,<br><span>en su forma</span><br>más serena.</h1>
+        <p class="intro">Estamos diseñando una chimenea decorativa de mesa con piedra de río, acero y una llama real. Una pieza pequeña para reunir a la familia alrededor de la mesa.</p>
+        <div class="acciones">
+          <a class="boton" href="#pieza">Conocer la pieza <span aria-hidden="true">↓</span></a>
+          <span class="nota">Proyecto familiar<br>en etapa de diseño</span>
         </div>
       </div>
-      <figure class="hero-visual">
-        <img src="https://boschmarin.com/cdnassets/BOB_90_ambienteadl.jpg" alt="Interior contemporáneo con una chimenea decorativa integrada y luz cálida" fetchpriority="high">
-        <div class="image-shade"></div>
-        <figcaption class="image-credit">Imagen de referencia: <a href="https://www.boschmarin.com/chimenea-bioetanol-electronica-bob-90" target="_blank" rel="noreferrer">Bosch Marín</a></figcaption>
-        <div class="hero-stamp"><span>01</span><span>Fuego<br>con intención</span></div>
+      <figure class="escena pendiente-bloque">
+        <div class="escena-mesa"></div>
+        <svg viewBox="0 0 400 260" role="img" aria-label="Ilustración de una chimenea de mesa con piedras de río y una llama">
+          <use href="#chimenea"/>
+        </svg>
+        <figcaption>Ilustración provisional · la foto del prototipo irá aquí</figcaption>
       </figure>
-      <div class="hero-side-label">ESTADO DE MÉXICO <span>·</span> 2026</div>
     </section>
 
-    <section class="intro-section section-pad" id="concepto">
-      <div class="section-kicker"><span>01</span> / EL CONCEPTO</div>
-      <div class="intro-grid">
+    <section class="seccion envoltura" id="concepto">
+      <p class="etiqueta">El concepto</p>
+      <div class="dos-columnas">
         <h2>Un objeto para<br>hacer <em>pausa.</em></h2>
-        <div class="intro-text">
-          <p class="large-copy">Una pieza de diseño para darle un nuevo centro a los espacios y a los momentos compartidos.</p>
-          <p>Aura Chimeneas es una idea en construcción. Queremos combinar una presencia cálida con un diseño cuidado, hecho en pequeñas series y desarrollado desde Metepec.</p>
-          <a class="text-link" href="#materiales">Explora la inspiración <span aria-hidden="true">↘</span></a>
+        <div>
+          <p class="destacado">Una pieza de diseño que le da un nuevo centro a la sala, al comedor o a la terraza techada.</p>
+          <p class="secundario"><span class="pendiente">Aura Chimeneas</span> es una idea en construcción. Queremos unir materiales de la región con un diseño cuidado, hecho en series pequeñas y armado en Metepec. Antes de vender, el producto completo será revisado por especialistas.</p>
+          <a class="enlace" href="#pieza">Ver cómo está pensada →</a>
         </div>
       </div>
     </section>
 
-    <section class="materials-section" id="materiales">
-      <div class="materials-photo">
-        <img src="https://cdn.shopify.com/s/files/1/0606/3610/2864/products/algeiros-chimenea-de-etanol-de-sobremesa-con-dos-59890_1024x1024%402x.jpg?v=1655841787" alt="Chimenea decorativa de mesa como referencia de proporciones y materiales" loading="lazy">
-        <div class="photo-index">REFERENCIA VISUAL · NO ES NUESTRO PRODUCTO</div>
-        <div class="photo-credit">Foto de referencia: <a href="https://firstline.es/products/biochimenea-sobremesa-rectangular-1000w-con-dos-pantallas-de-cristal-templado-algeiros" target="_blank" rel="noreferrer">Firstline</a></div>
-      </div>
-      <div class="materials-copy">
-        <div class="section-kicker section-kicker-light"><span>02</span> / MATERIALES E INSPIRACIÓN</div>
-        <h2>Lo natural,<br>con intención.</h2>
-        <p>Nos inspiran las texturas minerales, los tonos tierra y los objetos que se sienten bien en casa. Estamos investigando materiales y proveedores para encontrar el equilibrio entre estética, calidad y seguridad.</p>
-        <ul class="material-list">
-          <li><span>01</span> Piedra de río de origen responsable</li>
-          <li><span>02</span> Una estructura sencilla y duradera</li>
-          <li><span>03</span> Componentes seleccionados con cuidado</li>
-        </ul>
-        <p class="small-note">Los materiales y el diseño final siguen en evaluación. Las imágenes muestran referencias, no el producto terminado.</p>
+    <section class="pieza seccion envoltura" id="pieza">
+      <p class="etiqueta">La pieza</p>
+      <h2>Cuatro partes,<br><em>una sola llama.</em></h2>
+      <div class="pieza-grid">
+        <div class="diagrama pendiente-bloque">
+          <svg viewBox="0 0 520 300" role="img" aria-label="Diagrama de las cuatro partes de la chimenea: piedras de río, quemador certificado, aislante y contenedor de acero">
+            <g fill="none" stroke="#9a5137" stroke-opacity=".5" stroke-dasharray="3 4">
+              <line x1="300" y1="48" x2="360" y2="48"/>
+              <line x1="300" y1="112" x2="360" y2="112"/>
+              <line x1="300" y1="176" x2="360" y2="176"/>
+              <line x1="300" y1="244" x2="360" y2="244"/>
+            </g>
+            <g>
+              <ellipse cx="96" cy="48" rx="20" ry="8" fill="#d8d1c3"/>
+              <ellipse cx="134" cy="52" rx="16" ry="7" fill="#a59b8a"/>
+              <ellipse cx="170" cy="46" rx="18" ry="8" fill="#c4bba9"/>
+              <ellipse cx="206" cy="52" rx="15" ry="6" fill="#8d8574"/>
+              <ellipse cx="240" cy="47" rx="19" ry="8" fill="#d8d1c3"/>
+              <ellipse cx="272" cy="52" rx="13" ry="6" fill="#a59b8a"/>
+            </g>
+            <polygon points="110,104 250,104 266,116 94,116" fill="#4a4b43"/>
+            <rect x="94" y="116" width="172" height="10" fill="#2b2c26"/>
+            <rect x="150" y="106" width="60" height="6" rx="3" fill="#1f201b"/>
+            <polygon points="70,170 290,170 306,182 54,182" fill="#d9cdb6"/>
+            <rect x="54" y="182" width="252" height="8" fill="#c4b79d"/>
+            <polygon points="62,232 298,232 330,250 30,250" fill="#3a3b33"/>
+            <rect x="30" y="250" width="300" height="26" fill="url(#g-metal)"/>
+            <text x="370" y="44" class="num">1</text><text x="388" y="44">Piedras de río</text>
+            <text x="388" y="62">decorativas</text>
+            <text x="370" y="108" class="num">2</text><text x="388" y="108">Quemador certificado</text>
+            <text x="388" y="126">para bioetanol</text>
+            <text x="370" y="172" class="num">3</text><text x="388" y="172">Base aislante</text>
+            <text x="370" y="240" class="num">4</text><text x="388" y="240">Contenedor</text>
+            <text x="388" y="258">de acero</text>
+          </svg>
+          <ol class="leyenda">
+            <li>Piedras de río decorativas</li>
+            <li>Quemador certificado para bioetanol</li>
+            <li>Base aislante</li>
+            <li>Contenedor de acero</li>
+          </ol>
+        </div>
+        <div>
+          <dl class="ficha">
+            <div><dt>Modelo</dt><dd><span class="pendiente">Nombre por definir</span></dd></div>
+            <div><dt>Uso previsto</dt><dd>Decorativo, sobre mesa, en interior ventilado <span class="pendiente">(confirmar con especialista)</span></dd></div>
+            <div><dt>Medidas</dt><dd><span class="pendiente">— × — × — cm</span></dd></div>
+            <div><dt>Materiales</dt><dd>Acero, piedra de río de origen legal y aislante con ficha técnica</dd></div>
+            <div><dt>Combustible</dt><dd>Bioetanol. No se incluye ni se envía con la pieza</dd></div>
+            <div><dt>Precio</dt><dd><span class="pendiente">En estudio</span></dd></div>
+          </dl>
+          <p class="aviso-seguridad"><strong>Primero la seguridad.</strong> El quemador será de un fabricante especializado, nunca improvisado. La pieza completa se revisará con especialistas antes de mostrarla encendida o venderla.</p>
+        </div>
       </div>
     </section>
 
-    <section class="process-section section-pad" id="proceso">
-      <div class="section-kicker"><span>03</span> / CÓMO LO ESTAMOS PENSANDO</div>
-      <div class="process-heading">
-        <h2>Primero, hacerlo<br><em>bien.</em></h2>
-        <p>Una llama real exige atención desde el primer boceto. Nuestro proceso pone la revisión del diseño y la seguridad antes de cualquier venta.</p>
+    <section class="oscuro seccion envoltura" id="materiales">
+      <p class="etiqueta">Materiales e inspiración</p>
+      <div class="dos-columnas">
+        <h2>Lo natural,<br><em>con intención.</em></h2>
+        <p class="secundario">Nos inspiran las texturas del Valle de Toluca: la piedra de río, el barro de Metepec y los tonos de la tierra. Buscamos proveedores formales que nos den factura, origen y fichas técnicas de cada pieza.</p>
       </div>
-      <div class="process-cards">
-        <article class="process-card">
-          <span class="card-number">01</span>
-          <div class="card-icon icon-sketch" aria-hidden="true"><span></span></div>
-          <h3>Escuchar</h3>
-          <p>Conocer qué buscan las personas y qué preguntas tienen antes de elegir una chimenea decorativa.</p>
-        </article>
-        <article class="process-card">
-          <span class="card-number">02</span>
-          <div class="card-icon icon-material" aria-hidden="true"><span></span></div>
-          <h3>Diseñar</h3>
-          <p>Explorar formas y materiales junto con especialistas en diseño de producto y aparatos térmicos.</p>
-        </article>
-        <article class="process-card">
-          <span class="card-number">03</span>
-          <div class="card-icon icon-check" aria-hidden="true"><span></span></div>
-          <h3>Revisar</h3>
-          <p>Evaluar el producto completo, sus instrucciones y los requisitos que correspondan antes de vender.</p>
-        </article>
+      <div class="materiales-grid">
+        <div class="material"><div class="muestra muestra-piedra"></div><h3>Piedra de río</h3><p>De proveedor formal, limpia y seca.</p></div>
+        <div class="material"><div class="muestra muestra-metal"></div><h3>Acero negro</h3><p>Estructura sencilla y estable.</p></div>
+        <div class="material"><div class="muestra muestra-barro"></div><h3>Tonos de barro</h3><p>El color de Metepec como acento.</p></div>
+        <div class="material"><div class="muestra muestra-llama"></div><h3>Llama real</h3><p>Pequeña, tranquila y bajo control.</p></div>
       </div>
+      <p class="nota-oscura">Los materiales y el diseño final siguen en evaluación. Las imágenes de esta página son ilustraciones provisionales, no fotos del producto.</p>
     </section>
 
-    <section class="mood-section">
-      <figure class="mood-image">
-        <img src="https://kratki.com/media/catalog/product/thumbnail/a16bcf9dd2af332b8ee248dee4f7d73b0042aaf4d0d9603ed780a383/image/w-AAToAwAA6AMAAP8AAAAAAAAAAAAbOgAANAAAAGNhdGFsb2cvcHJvZHVjdC93YXRlcm1hcmtvd2Vic2l0ZXMvNS9kcnVrLWFiLXMtMS5wbmc/1422310/500x500/111/99/8/0/8012_wiz1.png" alt="Referencia visual de una chimenea decorativa compacta con vidrio" loading="lazy">
-        <figcaption>Referencia de producto: <a href="https://kratki.com/fr/cheminee-ethanol-a-poser-hotel-mini-tuv-8012" target="_blank" rel="noreferrer">Kratki</a></figcaption>
+    <section class="seccion envoltura" id="proceso">
+      <p class="etiqueta">Cómo lo estamos haciendo</p>
+      <div class="dos-columnas">
+        <h2>Primero,<br>hacerlo <em>bien.</em></h2>
+        <p class="secundario">Una llama real exige cuidado desde el primer boceto. Por eso avanzamos paso a paso y no vendemos nada antes de terminar la revisión.</p>
+      </div>
+      <ol class="pasos">
+        <li class="paso"><h3>Escuchar</h3><p>Platicar con familias, diseñadores y tiendas de la región sobre lo que buscan en una chimenea de mesa.</p><span class="estado actual">En curso</span></li>
+        <li class="paso"><h3>Diseñar</h3><p>Elegir materiales con documentos y dibujar la pieza con ayuda de un especialista en aparatos térmicos.</p><span class="estado">Siguiente</span></li>
+        <li class="paso"><h3>Revisar</h3><p>Probar el producto completo, sus instrucciones y los requisitos que apliquen en México.</p><span class="estado">Pendiente</span></li>
+        <li class="paso"><h3>Lanzar</h3><p>Ofrecer una primera serie pequeña en Metepec y el Valle de Toluca, y después en todo México.</p><span class="estado">Pendiente</span></li>
+      </ol>
+    </section>
+
+    <section class="frase">
+      <figure class="escena pendiente-bloque">
+        <div class="escena-mesa"></div>
+        <svg viewBox="0 0 400 260" role="img" aria-label="Ilustración de la chimenea de mesa encendida en un ambiente de noche">
+          <use href="#chimenea"/>
+        </svg>
+        <figcaption>Ilustración provisional · foto de ambiente pendiente</figcaption>
       </figure>
-      <div class="mood-copy">
-        <span class="quote-mark" aria-hidden="true">“</span>
-        <p>Diseñar para el espacio.<br>Y para lo que sucede<br>alrededor de él.</p>
-        <span class="mood-caption">AURA CHIMENEAS <i>—</i> METEPEC, MÉXICO</span>
+      <div class="frase-texto envoltura">
+        <blockquote>Diseñar para el espacio, y para lo que sucede alrededor de él.</blockquote>
+        <cite>Aura Chimeneas · Metepec, México</cite>
       </div>
     </section>
 
-    <section class="contact-section section-pad" id="contacto">
-      <div class="contact-copy">
-        <div class="section-kicker"><span>04</span> / SIGUE EL PROYECTO</div>
-        <h2>Las buenas ideas<br>se hacen <em>en compañía.</em></h2>
-        <p>¿Te gustaría conocer los avances o compartir tu opinión? Estamos validando el concepto con personas y profesionales de la región.</p>
-      </div>
-      <form class="interest-form" id="interest-form">
-        <label for="email">Tu correo electrónico</label>
-        <div class="input-row">
-          <input id="email" name="email" type="email" placeholder="nombre@correo.com" autocomplete="email" required>
-          <button type="submit" aria-label="Enviar correo de interés">↗</button>
+    <section class="seccion envoltura" id="contacto">
+      <div class="contacto-grid">
+        <div>
+          <p class="etiqueta">Sigue el proyecto</p>
+          <h2>Las buenas ideas<br>se hacen <em>en compañía.</em></h2>
+          <p class="secundario" style="margin-top:24px">¿Te gustaría conocer los avances o darnos tu opinión? Estamos platicando con personas y profesionales de la región para mejorar el diseño.</p>
+          <dl class="datos-contacto">
+            <div><dt>Correo</dt><dd><span class="pendiente">hola@[dominio].mx</span></dd></div>
+            <div><dt>WhatsApp</dt><dd><span class="pendiente">+52 722 000 0000</span></dd></div>
+            <div><dt>Instagram</dt><dd><span class="pendiente">@[usuario]</span></dd></div>
+            <div><dt>Ubicación</dt><dd>Metepec, Estado de México · sin tienda física</dd></div>
+          </dl>
         </div>
-        <p class="form-hint">Esta es una demostración. El formulario aún no guarda ni envía datos.</p>
-        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
-      </form>
+        <form class="formulario" id="formulario-interes" novalidate>
+          <div class="campo">
+            <label for="nombre">Tu nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Ej. María López">
+          </div>
+          <div class="campo">
+            <label for="correo">Tu correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" placeholder="nombre@correo.com" required>
+          </div>
+          <div class="campo">
+            <label for="espacio">¿Dónde la imaginas?</label>
+            <select id="espacio" name="espacio">
+              <option>En la sala o el comedor</option>
+              <option>En mi negocio (restaurante, hotel, tienda)</option>
+              <option>En un proyecto de diseño de interiores</option>
+              <option>Todavía no lo sé</option>
+            </select>
+          </div>
+          <label class="consentimiento" for="acepto">
+            <input id="acepto" name="acepto" type="checkbox" required>
+            <span>Acepto que me escriban sobre el proyecto. <span class="pendiente">Aviso de privacidad en preparación</span>.</span>
+          </label>
+          <button class="boton" type="submit">Quiero recibir noticias <span aria-hidden="true">→</span></button>
+          <p class="aviso-form">Esta es una muestra. El formulario todavía no guarda ni envía datos.</p>
+          <p class="mensaje-form" id="mensaje-form" role="status" aria-live="polite"></p>
+        </form>
+      </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <a class="brand brand-footer" href="#inicio"><img class="brand-logo" src="assets/logo.png" alt=""><span>AURA <em>CHIMENEAS</em></span></a>
-    <p>Una idea en desarrollo desde Metepec, Estado de México.</p>
-    <div class="footer-meta"><span>© 2026 Aura Chimeneas · Marca de muestra</span><a href="#inicio">Volver arriba ↑</a></div>
+  <footer class="pie envoltura">
+    <a class="marca" href="#inicio"><img class="logo" src="assets/logo-320.png" alt="" width="36" height="36"><span>AURA <em>CHIMENEAS</em></span></a>
+    <a class="enlace" href="marca.html">Ver la guía de marca →</a>
+    <div class="pie-meta">
+      <span>© 2026 <span class="pendiente">Aura Chimeneas</span> · Nombre de muestra, registro pendiente</span>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
   </footer>
+
+  <button class="boton-pendientes" type="button" id="boton-pendientes" aria-pressed="false">Resaltar pendientes</button>
 </body>
 </html>
